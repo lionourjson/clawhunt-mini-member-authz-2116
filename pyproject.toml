@@ -1,0 +1,13 @@
+[project]
+name = "mini-member-authz"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.135.1",
+  "SQLAlchemy==2.0.48",
+  "PyJWT==2.12.1",
+  "psycopg[binary]==3.2.10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
